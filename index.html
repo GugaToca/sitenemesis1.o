@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suporte em Tecnologia para Empresas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- FUNDO CANVAS (placa-mãe) -->
+  <canvas id="pcbCanvas" aria-hidden="true"></canvas>
+
+  <!-- CAMADA DE UI -->
+  <div class="app">
+
+    <header class="header">
+      <div class="container header__content">
+        <div class="brand">
+          <div class="brand__icon" aria-hidden="true"></div>
+          <div class="brand__name">Company Line</div>
+        </div>
+
+        <nav class="nav">
+          <a href="#servicos" class="nav__link">Serviços</a>
+          <a href="#sobre" class="nav__link">Sobre</a>
+          <a href="#contato" class="nav__btn">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero__content">
+          <h1 class="hero__title">Suporte em Tecnologia<br/>para Empresas</h1>
+          <p class="hero__subtitle">
+            Segurança digital, servidores em nuvem e infraestrutura<br/>
+            de TI para o seu negócio.
+          </p>
+          <a href="#contato" class="cta">Falar com um especialista!</a>
+        </div>
+      </section>
+
+      <!-- SERVIÇOS -->
+      <section id="servicos" class="section">
+        <div class="container">
+          <div class="section__head">
+            <span class="section__dot"></span>
+            <h2 class="section__title">Serviços</h2>
+            <span class="section__line"></span>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <header class="card__head">
+                <h3>Suporte Técnico Empresarial</h3>
+                <span class="card__led"></span>
+              </header>
+              <p>Atendimento remoto e presencial, contratos de suporte e manutenção preventiva para empresas.</p>
+            </article>
+
+            <article class="card">
+              <header class="card__head">
+                <h3>Venda e Suporte de Equipamentos</h3>
+                <span class="card__led"></span>
+              </header>
+              <p>Computadores, servidores, redes e infraestrutura completa para o ambiente corporativo.</p>
+            </article>
+
+            <article class="card">
+              <header class="card__head">
+                <h3>Servidor em Nuvem</h3>
+                <span class="card__led"></span>
+              </header>
+              <p>Compartilhamento seguro de arquivos, backup e acesso remoto com total controle.</p>
+            </article>
+
+            <article class="card">
+              <header class="card__head">
+                <h3>Antivírus Corporativo</h3>
+                <span class="card__led"></span>
+              </header>
+              <p>Licenças Bitdefender com proteção contra vírus, ransomware e ameaças digital.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+      <section id="sobre" class="section section--tight">
+        <div class="container">
+          <div class="section__head">
+            <span class="section__dot"></span>
+            <h2 class="section__title">Sobre</h2>
+            <span class="section__line"></span>
+          </div>
+
+          <div class="panel">
+            <p>
+              Atuamos com foco em suporte empresarial e soluções em tecnologia,
+              oferecendo segurança, estabilidade e eficiência para empresas.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section id="contato" class="section section--tight">
+        <div class="container">
+          <div class="section__head">
+            <span class="section__dot"></span>
+            <h2 class="section__title">Contato</h2>
+            <span class="section__line"></span>
+          </div>
+
+          <p class="section__desc">Entre em contato para atendimento empresarial.</p>
+
+          <div class="panel panel--contact">
+            <div class="contact__row">
+              <span class="contact__icon contact__icon--wa" aria-hidden="true"></span>
+              <div>
+                <div class="contact__label">WhatsApp:</div>
+                <div class="contact__value">(17) 98106-9836</div>
+              </div>
+            </div>
+
+            <div class="contact__row">
+              <span class="contact__icon contact__icon--mail" aria-hidden="true"></span>
+              <div>
+                <div class="contact__label">E-mail:</div>
+                <div class="contact__value">gustavotocalino08@outlook.com</div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="footer">
+            © 2025 - Suporte Empresarial e Soluções em TI
+          </footer>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
